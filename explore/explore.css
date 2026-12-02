@@ -13,7 +13,6 @@
     letter-spacing: 1px;
     margin-bottom: 20px;
     gap: 10px;
-    margin-top: 40px;
 }
 
 .banner-chamada i {
@@ -291,6 +290,7 @@
     height: 1px;
     margin: 0 auto;
     background: var(--vermelho);
+    margin-bottom: 20px;
 }
 .top-rankings,
 .estilos,
